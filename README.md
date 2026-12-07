@@ -1617,3 +1617,5 @@ Call the API to get the weather to file
 
 `Sun Dec  6 07:10:31 UTC 2026`, Qiyang: ☀️  +30°C
 
+`Mon Dec  7 07:46:29 UTC 2026`, location not found: sqlite read failed: disk I/O error: no space left on device
+
